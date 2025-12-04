@@ -1,0 +1,22 @@
+.buttonContainer{
+  margin-top: -30px;
+}
+button{
+  margin-left: 6px;
+  font-size: 20px;
+  padding: 10px;
+  border: none;
+  background-color: rgb(28, 117, 200);
+  color: white;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover{
+  scale: 1.05;
+}
+
+button:active{
+  background-color: rgb(100, 148, 193);
+}
